@@ -40,7 +40,7 @@
 
 == Solution Identification ==
 
-UR06 is the most challenging on the surface. Other costumes with masks normally provide vision for the cosplayer by means of disguising holes set in front of the eyes. This solution is not viable, assuming that the screen will be a standard off-the-shelf screen. 
+UR06 is the most challenging on the surface. Other costumes with masks normally provide vision for the cosplayer by means of disguising holes set in front of the eyes. Assuming that the screen will be a standard off-the-shelf LCD, this solution is not viable. 
 
 From lowest to highest tech, the following solutions were discussed:
 {| class="wikitable sortable"
@@ -49,7 +49,9 @@ From lowest to highest tech, the following solutions were discussed:
 |-
 | Raising the screen above the cosplayer's eyeline, allowing for a traditional disguised viewing area below the screen. || * Simplest to do
 
-* the neck of the character is black, so black material (such as ladies' tights) could be used. || * It would raise the height of the costume significantly. 
+* Potentially cheapest and fastest to build
+
+* The neck of the character is black, so black material (such as ladies' tights) could be used. || * It would raise the height of the costume significantly. 
 
 * Collisions with door frames would be likely, and raising the centre of gravity would make the whole thing very unstable.
 |-
@@ -59,7 +61,7 @@ From lowest to highest tech, the following solutions were discussed:
 
 *Would require a lot of space, and would potentially spoil the lines of the costume. 
 
-* Cleaning of mirrors could be difficult (dust, condensation)
+* Cleaning of mirrors could be difficult (dust, condensation etc)
 |-
 | Camera feed to an internal screen. || * Internal screen could provide additional benefit, such as a HUD allowing the cosplayer to see the current message on display, other messages available, battery life etc. 
 
