@@ -31,3 +31,48 @@
 |-
 |}
 
+== Solution Identification ==
+
+UR05 is the most challenging on the surface. Other costumes with masks normally provide vision for the cosplayer by means of disguising holes set in front of the eyes. This solution is not viable, assuming that the screen will be a standard off-the-shelf screen. 
+
+From lowest to highest tech, the following solutions were discussed:
+{| class="wikitable sortable"
+|-
+! Proposal !! Pros !! Cons
+|-
+| Raising the screen above the cosplayer's eyeline, allowing for a traditional disguised viewing area below the screen. || * Simplest to do
+
+* the neck of the character is black, so black material (such as ladies' tights) could be used. || * It would raise the height of the costume significantly. 
+
+* Collisions with door frames would be likely, and raising the centre of gravity would make the whole thing very unstable.
+|-
+| Periscope arrangement - use mirrors to see over, or to one side, of the screen. || * Low-tech; proven in military application. 
+
+* Quality of vision would be improved compared to previous proposal. || * Clunky. Initial alignment would be tricky, any loss of alignment (e.g. bumps, drops) would be difficult to correct, especially in the field. 
+
+*Would require a lot of space, and would potentially spoil the lines of the costume. 
+
+* Cleaning of mirrors could be difficult (dust, condensation)
+|-
+| Camera feed to an internal screen. || * Internal screen could provide additional benefit, such as a HUD allowing the cosplayer to see the current message on display, other messages available, battery life etc. 
+
+*Potentially best vision quality available - should be easier to align than the periscope option, and will have better durability. 
+
+*Camera will be easy to blend into the headpiece. 
+
+*Probably will require less space in front of the user than the periscope. 
+
+*Most fun to build! :) || * Most challenging to implement. 
+
+*Not proven. 
+
+*Additional power will be required. Will add the most weight to the helmet - additionally, this weight will be projected forward, so a counterweight at the back may be required. 
+
+*May cause additional heat buildup in the helmet.
+|-
+|}
+
+
+
+
+
