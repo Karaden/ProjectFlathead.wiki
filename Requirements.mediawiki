@@ -1,0 +1,41 @@
+== User requirements ==
+
+{| class="wikitable sortable"
+|-
+!Key !! Category   !! Description  !! Importance
+|-
+| UR01 || Appearance ||  Outward facing screen must be able to display basic text in several colours and weights, and some simple images  || mandatory
+|-
+| UR02 || Appearance || Multiple 'messages' must be available for display || mandatory
+|-
+| UR03 || Appearance || Messages can be chosen and displayed on demand by the cosplayer || highly desirable
+|-
+| UR04 || Appearance || Outward facing screen should be large enough to obscure the head of the cosplayer || mandatory
+|-
+| UR05 || Practicality || Cosplayer must be able to walk around the convention - no tethers (mains, internet etc) || mandatory
+|-
+| UR06 || Practicality || Cosplayer must be able to see sufficiently to be able to walk around safely || mandatory
+|- 
+| UR07 || Practicality || Cosplayer must be able to comfortably wear the rig for at least 30 minutes || mandatory
+|-
+| UR08 || Practicality || Cosplayer must be able to comfortably wear the rig for at least 90 minutes || highly desirable
+|-
+| UR09 || Practicality || Downtime must be limited to 15 minutes in any one-hour period || mandatory
+|-
+| UR10 || Practicality || Downtime must be limited to 10 minutes in any two-hour period || highly desirable
+|-
+|}
+
+
+== System Requirements ==
+
+{| class="wikitable sortable"
+|-
+! Key !! Description  !! Importance
+|- 
+| SR01 || Rig must not require mains electricity to function || mandatory
+|-
+| SR02 || Powersource should be modular, to reduce downtime (e.g. battery packs) || mandatory
+|}
+
+
