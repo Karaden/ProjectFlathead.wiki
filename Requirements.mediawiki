@@ -4,7 +4,7 @@
 |-
 ! Category   !! Description  !! Importance
 |-
-| Appearance ||  Outward facing screen must be able to display basic text, and some simple images  || mandatory
+| Appearance ||  Outward facing screen must be able to display basic text in several colours and weights, and some simple images  || mandatory
 |-
 | Appearance || Multiple 'messages' must be available for display || mandatory
 |-
