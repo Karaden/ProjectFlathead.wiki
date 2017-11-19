@@ -1,5 +1,6 @@
 == Solution Identification ==
 
+=== UR06 ===
 UR06 is the most challenging on the surface. Other costumes with masks normally provide vision for the cosplayer by means of disguising holes set in front of the eyes. Assuming that the screen will be a standard off-the-shelf LCD, this solution is not viable. 
 
 From lowest to highest tech, the following solutions were discussed:
@@ -43,4 +44,15 @@ From lowest to highest tech, the following solutions were discussed:
 
 The preferred option is the camera and internal screen. It is the most interesting approach, and the benefits it provides will be very advantageous to the rest of the project.
 
+=== UR02 and UR03 ===
+
+The simplest way to satisfy UR02 would be a simple looped display, from a pre-selected list of messages. The cosplayer would be unable to respond to conversation this way, though.
+
+To satisfy UR03, some sort of control mechanism would need to available to the cosplayer, allowing them to select from a predefined list. This would allow for simple conversational responses.
+
+The most ambitious option would be to provide dynamic messages to the screen. This would require either an additional person's aid (not ideal), or a voice-to-text setup. This is probably outside of the scope of the project for now. However, if time permits it could be revisited at a later stage.
+
+=== UR04, and UR07/8 ===
+
+I've chosen to use the ASUS MB168 USB LCD screen (see the Hardware page for info). It provides a larger screen than any tablet available (within my budget, at least), and is very lightweight. It draws power from the same USB cable as it uses for data, so the number of cables is kept low. The DisplayLink chipset is supported by Linux and Android systems, so that keeps options available as to the processing part of the rig.
 
