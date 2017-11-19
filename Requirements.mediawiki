@@ -1,0 +1,33 @@
+== User requirements ==
+
+{| class="wikitable sortable"
+|-
+! Category   !! Description  !! Importance
+|-
+| Appearance ||  Outward facing screen must be able to display basic text, and some simple images  || mandatory
+|-
+| Appearance || Multiple 'messages' must be available for display || mandatory
+|-
+| Appearance || Messages can be chosen and displayed on demand || highly desirable
+|-
+| Appearance || Outward facing screen should be large enough to obscure the head of the cosplayer || mandatory
+|-
+| Practicality || Cosplayer must be able to see sufficiently to be able to walk around || mandatory
+|-
+| Practicality || Cosplayer must be able to comfortably wear the rig for at least half an hour || mandatory
+|- 
+| Practicality || Cosplayer must be able to comfortably wear the rig for at least an hour || highly desirable
+|-
+|}
+
+
+== System Requirements ==
+
+{| class="wikitable sortable"
+|-
+! Description  !! Importance
+|- 
+| Rig must not require mains electricity to function || mandatory
+|-
+|}
+
