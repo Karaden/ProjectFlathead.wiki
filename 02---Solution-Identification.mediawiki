@@ -56,3 +56,8 @@ The most ambitious option would be to provide dynamic messages to the screen. Th
 
 I've chosen to use the ASUS MB168 USB LCD screen (see the Hardware page for info). It provides a larger screen than any tablet available (within my budget, at least), and is very lightweight. It draws power from the same USB cable as it uses for data, so the number of cables is kept low. The DisplayLink chipset is supported by Linux and Android systems, so that keeps options available as to the processing part of the rig.
 
+=== Other ===
+
+The  main typeface used in the initial artwork appears to be one of the 'Resistance is' family by Comicraft. (Probably https://www.fonts.com/font/comicraft/resistance/is-futile?SiteId=15 or perhaps https://www.fontspring.com/fonts/comicraft/resistance-is-lowered )
+
+The Mood Prompt typeface seems to be similar to the 'Data Control' font by Vic Fieger (https://www.1001freefonts.com/data-control.font)
