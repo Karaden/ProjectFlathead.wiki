@@ -58,10 +58,15 @@ I've chosen to use the ASUS MB168 USB LCD screen (see the Hardware page for info
 
 === UR01 ===
 
-The  main typeface used in the initial artwork appears to be one of the 'Resistance is' family by Comicraft. (Probably https://www.fonts.com/font/comicraft/resistance/is-futile?SiteId=15 or perhaps https://www.fontspring.com/fonts/comicraft/resistance-is-lowered )
+The  main typeface used in the initial artwork appears to be one of the 'Resistance is' family by Comicraft.
+* https://www.fonts.com/font/comicraft/resistance/is-futile?SiteId=15 
+* https://www.fontspring.com/fonts/comicraft/resistance-is-lowered 
 
-A free alternative has been identified: Furmanite, by Neale Davison. ( https://www.whatfontis.com/Furmanite-Bold.font ) 
+A free alternative has been identified: Furmanite, by Neale Davison. 
+* https://www.whatfontis.com/Furmanite-Bold.font
 
-The Mood Prompt typeface seems to be similar to the 'Data Control' font by Vic Fieger (https://www.1001freefonts.com/data-control.font)
+The Mood Prompt typeface seems to be similar to the 'Data Control' font by Vic Fieger 
+* https://www.1001freefonts.com/data-control.font
+
 
 The images from the Lost Light artwork don't use a particularly distinctive typeface.
