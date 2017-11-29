@@ -8,6 +8,8 @@ I have access to a Samsung Galaxy Note 8. Processing power on this platform woul
 ## Camera:
 There is an app called CameraFi2 on the Playstore. This app has proved capable of showing video from a USB camera connected to the Note via a USB hub and OTG connector (with no need for root privileges). This proves it's at least possible to do.
 
+Sadly, it doesn't seem to be as trivial as iterating through the CameraDevices list - a quick test of that doesn't detect the USB camera by default. More experimentation is needed.
+
 
 ## Second Screen:
 This is the trickier one. A USB Monitor has been successfully connected to the same USB hub setup used for the camera. However, the DisplayLink Presenter software is only capable of mirroring the main phone screen onto the secondary one, not extending (showing different things on each screen). 
