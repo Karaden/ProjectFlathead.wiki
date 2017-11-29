@@ -6,7 +6,7 @@ I have access to a Samsung Galaxy Note 8. Processing power on this platform woul
 
 
 ## Camera:
-There is an app called CameraFi2 on the Playstore. This app has proved capable of showing video from a USB camera connected to the Note via a USB hub and OTG connector (without root privileges!). This proves it's at least possible to do.
+There is an app called CameraFi2 on the Playstore. This app has proved capable of showing video from a USB camera connected to the Note via a USB hub and OTG connector (with no need for root privileges). This proves it's at least possible to do.
 
 
 ## Second Screen:
