@@ -1,0 +1,19 @@
+### Camera
+A working prototype has been created using OpenCVwithUVC
+
+### Screens
+
+
+The following series of articles discuss the use of DisplayManager, and later MediaRouter. The sample code for DisplayManager has been tested on my setup, and successfully extends the single app over two screens! 
+
+https://blog.stylingandroid.com/multiple-displays-part-1/
+
+https://blog.stylingandroid.com/multiple-displays-part-2/
+
+https://blog.stylingandroid.com/multiple-displays-part-3/
+
+https://blog.stylingandroid.com/multiple-displays-part-4/
+
+https://blog.stylingandroid.com/multiple-displays-part-5/
+
+(The limitation seems to be that one app may be spread across two screens, but two separate apps cannot. Whether this is still the case now that Split View is a standard feature remains to be seen - it is out of scope for this project.)
