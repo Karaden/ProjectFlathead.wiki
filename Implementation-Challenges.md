@@ -31,4 +31,4 @@ https://blog.stylingandroid.com/multiple-displays-part-4/
 
 https://blog.stylingandroid.com/multiple-displays-part-5/
 
-(The limitation seems to be that one app may be spread across two screens, but two separate apps cannot. Whether this remains the case with Split View now a standard feature remains to be seen - it is out of scope for this project.)
+(The limitation seems to be that one app may be spread across two screens, but two separate apps cannot. Whether this is still the case now that Split View is a standard feature remains to be seen - it is out of scope for this project.)
