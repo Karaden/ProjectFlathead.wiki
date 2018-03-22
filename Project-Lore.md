@@ -4,4 +4,4 @@ Tidbits worth remembering:
 
 * DisplayLink Presenter is a bit unstable - doesn't seem to shut down very gracefully. It will normally work the first time the screen is plugged into the phone, but not subsequently. A reboot of the phone seems to be necessary.
 
-* DisplayLink Presenter doesn't seem to play well with the ADB Wifi Connect (wireless debugger connector) in Android Studio. If Presenter is running, ADB Wifi won't connect. If ADB is connect, Presenter won't start. Need to confirm if using a USB hub allows use of both simultaneously. 
+* DisplayLink Presenter doesn't seem to play well with the ADB Wifi Connect (wireless debugger connector) in Android Studio. If Presenter is running, ADB Wifi won't connect. If ADB is connected, Presenter won't start. Need to confirm if using a USB hub allows use of both simultaneously. 
