@@ -1,5 +1,5 @@
 ### Camera
-A working prototype has been created using OpenCVwithUVC
+A working prototype has been created using OpenCVwithUVC (see: https://github.com/saki4510t/OpenCVwithUVC )
 
 ### Screens
 
