@@ -33,3 +33,9 @@ https://github.com/AdnanHodzic/displaylink-debian/blob/master/post-install-guide
 Samsung Galaxy Note 8
 
 
+# Headset: 
+StealthVR VR200 
+http://www.stealthvr.net/products/vr200/
+
+# Wireless Charger
+http://teslawirelessdevice.com/1423/1480/productDetail_0.html
