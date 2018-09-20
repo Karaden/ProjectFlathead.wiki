@@ -15,25 +15,28 @@ The armour itself was made from heat-moulded 2mm and 5mm EVA foam covered in acr
 ##Tech Hardware 
 See Hardware page for detailed specs.
 
-ASUS USB-powered LCD screen provided the external display, with Y cable
-2x Trust Viveo webcams providing the video feed to the internal display
-Trust Oila 7-port USB 3.1 hub
-3x Ravpower USB power banks
-Vizor Bluetooth games controller
-
-Stealth VR headset, modified to contain a
-Energypad wireless charger
-Samsung Galaxy Note 8 for internal display and core processing
+* ASUS USB-powered LCD screen provided the external display, with Y cable (for direct connection to battery pack, since hub power wasn't sufficient)
+* 2x webcams providing the video feed to the internal display
+* 7-port USB 3.1 hub
+* 3x USB power banks
+* Bluetooth games controller
+* VR headset, modified to contain a
+* wireless charger
+* Samsung Galaxy Note 8 for internal display and core processing
 
 The 
 
 ##Tech Software
-Java android app
-stereoscopic HUD
-config files for messages, and 
+* Java android app
+* stereoscopic HUD
+* media routed to secondary display
+* display set to cycle through certain messages at random, or specific ones via bluetooth controller/HUD interface
+* config text files for messages and timer duration, for runtime changes
 
-# what worked well
+# What worked well
+* Power - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't drain battery pack)
 
-# what didn't work well
+# What didn't work well
+* Limited vision - blind spots, latency
 
-# unexpected challenges
+# Unexpected challenges
