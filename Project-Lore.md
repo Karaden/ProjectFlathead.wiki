@@ -10,6 +10,10 @@
 
 * DisplayLink Presenter doesn't seem to play well with the ADB Wifi Connect (wireless debugger connector) in Android Studio. If Presenter is running, ADB Wifi won't connect. If ADB is connected, Presenter won't start. Need to confirm if using a USB hub allows use of DLP while debugging. 
 
+* Secondary screen simulation can be enabled on Android devices. (Settings > Developer Options > Drawing > Simulate Secondary Displays.)
+* * I ended up using the 4K option to avoid distorting the layout. 
+* * The simulator did not work very well after the layout had the android:rotation property set to 90°
+
 
 ## Reference (for later)
 https://developers.google.com/vr/develop/android/vrview
