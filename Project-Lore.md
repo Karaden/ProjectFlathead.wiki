@@ -2,11 +2,11 @@
 
 * ADB Wifi Connect allows debugging of android apps via wifi. Yay!
 
-** Unfortunately, it seems to be very unstable - some update of either Android Studio or the target device meant that it stopped working at all towards the end. Frustrating!
+* * Unfortunately, it seems to be very unstable - some update of either Android Studio or the target device meant that it stopped working at all towards the end. Frustrating!
 
 * DisplayLink Presenter is a bit unstable - doesn't seem to shut down very gracefully. It will normally work the first time the screen is plugged into the phone, but not subsequently. A reboot of the phone seems to be necessary.
 
-** This actually seemed to resolve itself after a while - it worked perfectly during the latter half of development and all through use. Go figure.
+* * This actually seemed to resolve itself after a while - it worked perfectly during the latter half of development and all through use. Go figure.
 
 * DisplayLink Presenter doesn't seem to play well with the ADB Wifi Connect (wireless debugger connector) in Android Studio. If Presenter is running, ADB Wifi won't connect. If ADB is connected, Presenter won't start. Need to confirm if using a USB hub allows use of DLP while debugging. 
 
