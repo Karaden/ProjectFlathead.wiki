@@ -39,18 +39,25 @@ Messages were selected manually using the Bluetooth controller. A timer would al
 Chosen messages were routed to a secondary display via Presentation - no screen mirroring was involved.
 
 # What worked well
-* Power - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't fully drain battery pack)
-* Timer/auto change message - less fiddling.
-* Handset - small and discreet, most people didn't notice it until it was pointed out
+* **Power** - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't fully drain battery pack)
+* **Timer/auto change message** - less fiddling meant I could pay more attention to moving around and enjoying myself.
+* **Handset** - small and discreet enough that most people didn't notice it until it was pointed out.
 
 # What didn't work well
-* Vision - Latency was the biggest problem. Standing still, it was fine - when walking, it became very difficult to make out anything in detail, as everything blurred together. (This was mitigated by having my 'roadie' walk ahead of me in a bright red shirt, so I could easily pick him out and follow him!) I'd need to do further investigation as to whether this was primarily a limitation of the hardware, software, or both. That said, off the shelf webcams are probably not designed with motion in mind, so I would probably start by looking there.
+* **Vision - Latency** was the biggest problem. Standing still, it was fine - when walking, it became very difficult to make out anything in detail, as everything blurred together. (This was mitigated by having my 'roadie' walk ahead of me in a bright red shirt, so I could easily pick him out and follow him!) I'd need to do further investigation as to whether this was primarily a limitation of the hardware, software, or both. That said, off the shelf webcams are probably not designed with motion in mind, so I would probably start by looking there.
 
-* Vision - blind spots, both peripheral and directly in front of me. For the cosplay parade, I was required to walk up a ramp, across a stage, and down another ramp. Unfortunately, the front blind spot was large enough that the ramp had entirely disappeared from my vision before I had reached it. (Luckily for me, it seems the parade MCs are accustomed to steering people in bulky suits away from the edges!)
+* **Vision - blind spots**, both peripheral and directly in front of me. The biggest obstacle was the cosplay parade, where I was required to walk up a ramp, across a stage, and down another ramp. Unfortunately, the front blind spot was large enough that the ramp had entirely disappeared from my vision before I had reached it. (Luckily for me, it seems the parade MCs are accustomed to steering people in bulky suits away from the edges!)
 
-* Vision - viewing angle. A minor point, but having the cameras so much lower than eye level meant that when close up to people, I could only see up to their chins. Slightly tilting the camera mounting would have made a big difference. However, it would also potentially increase the front blind spot, so perhaps an inadvisable change until a solution could be implemented for that.
+* **Vision - viewing angle**. A minor point, but having the cameras so much lower than eye level meant that when close up to people, I could only see up to their chins. Slightly tilting the camera mounting would have made a big difference. However, it would also potentially increase the front blind spot, so perhaps an inadvisable change until a solution could be implemented for that.
 
-* Message selection - too slow/too many messages to pick from. A late change put the most commonly used messages together near the top, which mitigated this a bit, but I'd still like to come up with a better solution next time.
+A potential solution to both of these issues would be to put the cameras on some sort of motorised mount. I probably couldn't get anything fast enough to track the saccade motions of the eyes, but even matching head movement with a gyroscope would allow for a lot of improvement - assuming the latency issue was addressed!
+
+* **Message selection** - too slow/too many messages to pick from. A last-minute change put the most commonly used 
+messages together near the top, which mitigated this a bit, but I'd still like to come up with a better solution next time.
+
+* Unexplained crash approximately every hour
 
 # Unexpected challenges
-* Sound directionality! I hadn't anticipated how much my hearing would be impacted
+* Sound directionality! I hadn't anticipated how much my hearing would be impacted by not being able to turn my head.
+
+* Requirement capture failure: suit-wearing duration was far longer then anticipated. Should have included being able to sit down in suit; testing app for longer periods.
