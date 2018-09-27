@@ -24,14 +24,16 @@ See Hardware page for detailed specs.
 * wireless charger
 * Samsung Galaxy Note 8 for internal display and core processing
 
-The 
 
 ## Tech Software
-* Java android app
-* stereoscopic HUD
-* media routed to secondary display
-* display set to cycle through certain messages at random, or specific ones via bluetooth controller/HUD interface
-* config text files for messages and timer duration, for runtime changes
+
+The application was written in Java as an Android app. It presented the dual-webcams over a split-screen, to provide a stereoscopic view. (The initial alignment was interesting, but it did provide limited depth-perception.)
+
+A simple HUD was overlaid on the video feed, with a radiolist of all the available message options and which one was currently on display. The messages themselves were taken from two text config files (one for conversational messages and one for propaganda 'pop-ups'), so they could be altered at runtime.
+
+Messages were selected manually using the Bluetooth controller. A timer would also randomly select a propaganda message after a small period of idle time, so that I didn't need to manually keep picking messages while walking around.
+
+Chosen messages were routed to a secondary display via Presentation - no screen mirroring was involved.
 
 # What worked well
 * Power - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't drain battery pack)
