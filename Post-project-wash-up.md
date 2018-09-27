@@ -15,15 +15,18 @@ The armour itself was made from heat-moulded 2mm and 5mm EVA foam covered in acr
 ## Tech Hardware 
 See Hardware page for detailed specs.
 
-* ASUS USB-powered LCD screen provided the external display, with Y cable (for direct connection to battery pack, since hub power wasn't sufficient)
+* ASUS USB-powered LCD screen for the external display, with Y cable (for direct connection to battery pack, since hub power wasn't sufficient)
 * 2x webcams providing the video feed to the internal display
 * 7-port USB 3.1 hub
 * 3x USB power banks
 * Bluetooth games controller
 * VR headset, modified to contain a
-* wireless charger
+* wireless charging pad
 * Samsung Galaxy Note 8 for internal display and core processing
 
+The VR headset had to be modified slightly - the side holes needed to be enlarged enough to take the USB OTG adaptor plugged into the phone; a series of small holes were drilled to reduce heat build-up and condensation on the lenses; and a segment was removed to make space for the wireless charging pad.
+
+The wireless charger was added as a precautionary measure - the Bluetooth radio would be in use, and I was unsure how much power the USB hub would draw from the phone. I discovered during development, that while the phone was unable to draw power from the USB hub when acting as the host, it **could** still draw power using its wireless charging circuit. As a result, the wireless pad was added to the headset and connected to its own battery pack. This turned out to be largely unnecessary, but it was nice to have the redundancy.
 
 ## Tech Software
 
@@ -36,7 +39,7 @@ Messages were selected manually using the Bluetooth controller. A timer would al
 Chosen messages were routed to a secondary display via Presentation - no screen mirroring was involved.
 
 # What worked well
-* Power - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't drain battery pack)
+* Power - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't fully drain battery pack)
 
 # What didn't work well
 * Limited vision - blind spots, latency
