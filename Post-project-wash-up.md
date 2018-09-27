@@ -26,7 +26,7 @@ See Hardware page for detailed specs.
 
 The VR headset had to be modified slightly - the side holes needed to be enlarged enough to take the USB OTG adaptor plugged into the phone; a series of small holes were drilled to reduce heat build-up and condensation on the lenses; and a segment was removed to make space for the wireless charging pad.
 
-The wireless charger was added as a precautionary measure - the Bluetooth radio would be in use, and I was unsure how much power the USB hub would draw from the phone. I discovered during development, that while the phone was unable to draw power from the USB hub when acting as the host, it **could** still draw power using its wireless charging circuit. As a result, the wireless pad was added to the headset and connected to its own battery pack. This turned out to be largely unnecessary, but it was nice to have the redundancy.
+The wireless charger was added as a precautionary measure - the Bluetooth radio would be in use, and I was unsure how much power the USB hub would draw from the phone (even with it in flight mode). During development, I discovered that although the phone was unable to draw power over USB when acting as the host, it **could** still draw power using its wireless charging circuit. As a result, the wireless pad was added to the headset and connected to its own battery pack. This turned out to be largely unnecessary, but it was nice to have the redundancy.
 
 ## Software
 
@@ -39,8 +39,8 @@ Messages were selected manually using the Bluetooth controller. A timer would al
 Chosen messages were routed to a secondary display via Presentation - no screen mirroring was involved.
 
 # What worked well
-* **Power** - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't fully drain battery pack)
-* **Timer/auto change message** - less fiddling meant I could pay more attention to moving around and enjoying myself.
+* **Power** Battery life far exceeded estimated requirements. The rig ran for 4+ hours on the day, and could have continued much longer. (I accidentally left screen connected overnight, and it still didn't fully drain its battery pack)
+* **Timer/auto change message** Less fiddling meant I could pay more attention to moving around and enjoying myself.
 * **Handset** - small and discreet enough that most people didn't notice it until it was pointed out.
 
 # What didn't work well
