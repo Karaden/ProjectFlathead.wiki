@@ -12,7 +12,7 @@ I customised a black morph suit as a base layer, with velcro attachment points f
 
 The armour itself was made from heat-moulded 2mm and 5mm EVA foam covered in acrylic spray paint. Contact cement was used for the construction, and velcro to attach the various pieces. (The hand pieces were glued directly to the base suit, due to their small size.)
 
-## Tech Hardware 
+## Hardware 
 See Hardware page for detailed specs.
 
 * ASUS USB-powered LCD screen for the external display, with Y cable (for direct connection to battery pack, since hub power wasn't sufficient)
@@ -28,20 +28,29 @@ The VR headset had to be modified slightly - the side holes needed to be enlarge
 
 The wireless charger was added as a precautionary measure - the Bluetooth radio would be in use, and I was unsure how much power the USB hub would draw from the phone. I discovered during development, that while the phone was unable to draw power from the USB hub when acting as the host, it **could** still draw power using its wireless charging circuit. As a result, the wireless pad was added to the headset and connected to its own battery pack. This turned out to be largely unnecessary, but it was nice to have the redundancy.
 
-## Tech Software
+## Software
 
 The application was written in Java as an Android app. It presented the dual-webcams over a split-screen, to provide a stereoscopic view. (The initial alignment was interesting, but it did provide limited depth-perception.)
 
 A simple HUD was overlaid on the video feed, with a radiolist of all the available message options and which one was currently on display. The messages themselves were taken from two text config files (one for conversational messages and one for propaganda 'pop-ups'), so they could be altered at runtime.
 
-Messages were selected manually using the Bluetooth controller. A timer would also randomly select a propaganda message after a small period of idle time, so that I didn't need to manually keep picking messages while walking around.
+Messages were selected manually using the Bluetooth controller. A timer would also randomly select a propaganda message after a short period of idle time, so that I didn't need to manually keep picking messages while walking around.
 
 Chosen messages were routed to a secondary display via Presentation - no screen mirroring was involved.
 
 # What worked well
 * Power - battery life far exceeded estimated requirements (ran for 4+ hours on the day; accidentally left screen connected overnight, still didn't fully drain battery pack)
+* Timer/auto change message - less fiddling.
+* Handset - small and discreet, most people didn't notice it until it was pointed out
 
 # What didn't work well
-* Limited vision - blind spots, latency
+* Vision - Latency was the biggest problem. Standing still, it was fine - when walking, it became very difficult to make out anything in detail, as everything blurred together. (This was mitigated by having my 'roadie' walk ahead of me in a bright red shirt, so I could easily pick him out and follow him!) I'd need to do further investigation as to whether this was primarily a limitation of the hardware, software, or both. That said, off the shelf webcams are probably not designed with motion in mind, so I would probably start by looking there.
+
+* Vision - blind spots, both peripheral and directly in front of me. For the cosplay parade, I was required to walk up a ramp, across a stage, and down another ramp. Unfortunately, the front blind spot was large enough that the ramp had entirely disappeared from my vision before I had reached it. (Luckily for me, it seems the parade MCs are accustomed to steering people in bulky suits away from the edges!)
+
+* Vision - viewing angle. A minor point, but having the cameras so much lower than eye level meant that when close up to people, I could only see up to their chins. Slightly tilting the camera mounting would have made a big difference. However, it would also potentially increase the front blind spot, so perhaps an inadvisable change until a solution could be implemented for that.
+
+* Message selection - too slow/too many messages to pick from. A late change put the most commonly used messages together near the top, which mitigated this a bit, but I'd still like to come up with a better solution next time.
 
 # Unexpected challenges
+* Sound directionality! I hadn't anticipated how much my hearing would be impacted
