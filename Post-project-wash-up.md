@@ -22,7 +22,7 @@ See Hardware page for detailed specs.
 * Bluetooth games controller
 * VR headset, modified to contain a
 * wireless charging pad
-* Samsung Galaxy Note 8 for internal display and core processing
+* Samsung Galaxy Note 8 (with OTG adaptor) for internal display and core processing
 
 The VR headset had to be modified slightly - the side holes needed to be enlarged enough to take the USB OTG adaptor plugged into the phone; a series of small holes were drilled to reduce heat build-up and condensation on the lenses; and a segment was removed to make space for the wireless charging pad.
 
