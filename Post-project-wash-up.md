@@ -30,7 +30,7 @@ The wireless charger was added as a precautionary measure - the Bluetooth radio 
 
 ## Software
 
-The application was written in Java as an Android app. It presented the dual-webcams over a split-screen, to provide a stereoscopic view. (The initial alignment was interesting, but it did provide limited depth-perception.)
+The application was written in Java as an Android app. It presented the dual-webcams over a split-screen, to provide a stereoscopic view. (The initial alignment was fiddly, but it did provide limited depth-perception.)
 
 A simple HUD was overlaid on the video feed, with a radiolist of all the available message options and which one was currently on display. The messages themselves were taken from two text config files (one for conversational messages and one for propaganda 'pop-ups'), so they could be altered at runtime.
 
@@ -39,9 +39,11 @@ Messages were selected manually using the Bluetooth controller. A timer would al
 Chosen messages were routed to a secondary display via Presentation - no screen mirroring was involved.
 
 # What worked well
-* **Power** Battery life far exceeded estimated requirements. The rig ran for 4+ hours on the day, and could have continued much longer. (I accidentally left screen connected overnight, and it still didn't fully drain its battery pack)
-* **Timer/auto change message** Less fiddling meant I could pay more attention to moving around and enjoying myself.
-* **Handset** - small and discreet enough that most people didn't notice it until it was pointed out.
+* **Power:** Battery life far exceeded estimated requirements. The rig ran for 4+ hours on the day, and could have continued much longer. (I accidentally left screen connected overnight, and it still didn't fully drain its battery pack)
+
+* **Timer/auto change message:** Less fiddling meant I could pay more attention to moving around and enjoying myself.
+
+* **Handset:** It was small and discreet enough that most people didn't notice it until it was pointed out. Once I added a piece of foam to the control button I needed, it was easy to use without being able to see it.
 
 # What didn't work well
 * **Vision - Latency** was the biggest problem. Standing still, it was fine - when walking, it became very difficult to make out anything in detail, as everything blurred together. (This was mitigated by having my 'roadie' walk ahead of me in a bright red shirt, so I could easily pick him out and follow him!) I'd need to do further investigation as to whether this was primarily a limitation of the hardware, software, or both. That said, off the shelf webcams are probably not designed with motion in mind, so I would probably start by looking there.
@@ -55,9 +57,9 @@ A potential solution to both of these issues would be to put the cameras on some
 * **Message selection** - too slow/too many messages to pick from. A last-minute change put the most commonly used 
 messages together near the top, which mitigated this a bit, but I'd still like to come up with a better solution next time.
 
-* Unexplained crash approximately every hour
+* **Software crash:** There was an unexplained crash approximately every hour. The app would exit with little or no warning (occasionally artifacts would appear on the HUD just prior), leaving the last message still visible on the external display, but the internal display showing only the android desktop/home screen. This rendered me blind until the app could be restarted. The bug was only found in operation, and a source has not been identified yet.
 
 # Unexpected challenges
 * Sound directionality! I hadn't anticipated how much my hearing would be impacted by not being able to turn my head.
 
-* Requirement capture failure: suit-wearing duration was far longer then anticipated. Should have included being able to sit down in suit; testing app for longer periods.
+* Requirement capture failure: suit-wearing duration was far longer then anticipated. In hindsight, I should have anticipated needing able to sit down whilst in the suit. Ideally, I would also have tested the app for longer periods of time, which might have helped me to find and fix the crash bug before deployment.
