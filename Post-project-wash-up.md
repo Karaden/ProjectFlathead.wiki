@@ -57,7 +57,7 @@ A potential solution to both of these issues would be to put the cameras on some
 * **Message selection** - too slow/too many messages to pick from. A last-minute change put the most commonly used 
 messages together near the top, which mitigated this a bit, but I'd still like to come up with a better solution next time.
 
-* **Software crash:** There was an unexplained crash approximately every hour. The app would exit with little or no warning (occasionally artifacts would appear on the HUD just prior), leaving the last message still visible on the external display, but the internal display showing only the android desktop/home screen. This rendered me blind until the app could be restarted. The bug was only found in operation, and a source has not been identified yet.
+* **Software crash:** There was an unexplained crash approximately every hour. The app would exit with little or no warning (occasionally artefacts would appear on the HUD just prior), leaving the last message still visible on the external display, but the internal display showing only the android desktop/home screen. This rendered me blind until the app could be restarted. The bug was only found in operation, and a source has not been identified yet.
 
 # Unexpected challenges
 * Sound directionality! I hadn't anticipated how much my hearing would be impacted by not being able to turn my head.
