@@ -8,7 +8,7 @@ The aim of this project was to create a cosplay costume modelled on a robot from
 The scope of this wiki and git repo will be mainly just for the technical challenges (primarily, software). 
 
 
-Reference images are on the gallery page.
+Reference images are  in Gallery A.
 
 
 For the final results, see Gallery B and the Post project wash up page.
