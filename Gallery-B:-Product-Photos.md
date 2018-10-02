@@ -1,8 +1,8 @@
 [TFNation 2018 ClubCon Gallery](https://tfnation.com/2018/gallery/ClubCon/1) has a couple of photos of Project Flathead, along with the other entries to the cosplay competition.
 
-[Here's a video of the cosplay parade itself!](https://www.dailymotion.com/video/x6u0kal) Project Flathead is announced at 11:55.
+[Here's a video of the cosplay parade itself!](https://www.dailymotion.com/video/x6u0kal) Project Flathead (Dominus Ambus) is announced at 11:55.
 
-# Finished product
+Edited highlights below - for more pictures, including development photos, go [here](https://photos.app.goo.gl/4QEajuJH9eoKzCgDA).
 
 ![](https://lh3.googleusercontent.com/-vTj57-4Eng91-IU3TNR9-OULq3rpaZuuHnoLx8XhVTMFNyV5VlqUv_BHsyvrtvvaMGQiERznE_YhjBa0ZelCgYefPgY3bymbFOBJRYDlBGcMcZM4S5-CNGB5aBmwTixdg56Oop0vSQ=w2400)
 
