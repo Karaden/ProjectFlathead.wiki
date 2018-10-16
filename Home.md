@@ -11,10 +11,13 @@ The scope of this wiki and git repo will be mainly just for the technical challe
 Reference images are in Gallery A.
 
 
-For the final results, see Gallery B
+Photos of the final results, see Gallery B
 
 
-** For a concise summary of the project, see the Post project wash up page.**
+**For a concise summary of the project, see the Post project wash up page.**
+
+
+***
 
 
 ![](https://lh3.googleusercontent.com/8__DAFbykS4XoaC_0BO1ZScKKAEsTdL-0oyA9dwplKvoP_pC3XgkwWqUQeOacxsQy8NjlHUewkRz4Bvi_BnkomHKU-wtRUWt9WK54yf0bWEruSP9fXhWr9DUAD1SdIFSqLtkoaRJjyg=w2400)
