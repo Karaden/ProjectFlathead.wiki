@@ -62,4 +62,6 @@ messages together near the top, which mitigated this a bit, but I'd still like t
 # Unexpected challenges
 * Sound directionality! I hadn't anticipated how much my hearing would be impacted by not being able to turn my head.
 
-* Requirement capture failure: suit-wearing duration was far longer then anticipated. In hindsight, I should have anticipated needing able to sit down whilst in the suit. Ideally, I would also have tested the app for longer periods of time, which might have helped me to find and fix the crash bug before deployment.
+* Requirement capture failure: suit-wearing duration was far longer then anticipated. In hindsight, I should have anticipated needing able to sit down whilst in the suit. Ideally, I would also have been able to test the app for longer periods of time, which might have helped me to find and fix the crash bug before deployment.
+
+* Screen orientation. Initially the screen was deployed in a landscape orientation. However, this caused the headpiece supports to sit far too wide for my shoulders. Switching it to landscape was a quick win (and easier than getting the parts needed to redesign the support rig). It did cause some small issues though - the screen emulator and the IDE layout designer did not work as well as I'd hoped they would. Additionally, the screen was calibrated for a landscape viewing angle, so the contrast on the screen was not ideal.
